@@ -6,13 +6,13 @@ Please join us for our community meetings, held monthly. You can access the meet
 * [Oct 22 2020](#october-22-2020)
 
 
-## November 19  2020
+## November 1, 2020
 * [Meeting Minutes](https://docs.google.com/document/d/1oehIPIap3l5wIyX4RNnag4g8JnxL9w2qf-1A8nMSfyc/edit?usp=sharing)
 * Agenda: 
 > * 
 
 
-## October 22  2020
+## October 22, 2020
 * [Meeting Minutes](https://docs.google.com/document/d/1oehIPIap3l5wIyX4RNnag4g8JnxL9w2qf-1A8nMSfyc/edit?usp=sharing)
 * Agenda: 
 > * Introductions and meeting objective
